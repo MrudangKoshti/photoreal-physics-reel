@@ -1,0 +1,1 @@
+window.AM_T={END:9.2};

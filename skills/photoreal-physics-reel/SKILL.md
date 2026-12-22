@@ -1,12 +1,15 @@
 ---
 name: photoreal-physics-reel
-description: Make short vertical videos (Reels, Shorts, TikTok) that look photographed, built in code with three.js and rendered locally. Uses CC0 scanned 3D models and PBR textures, HDRI sky light, real rigid-body physics with fracture and slow motion, soft shadows, depth of field, motion blur, dust, steam and wind, plus a hook-first script, captions and synthesised sound. Use when someone asks for a realistic 3D reel, real physics, something falling, breaking or smashing, a "what happens if" safety or awareness video, a realistic explainer without filming, or wants a flat or low-poly 3D video to look real. No Blender and no rented GPU needed.
+description: Make short vertical videos (Reels, Shorts, TikTok) that look photographed, built in code with three.js and rendered locally. Uses CC0 scanned 3D models and PBR textures, HDRI sky light, real rigid-body physics with fracture and slow motion, soft shadows, depth of field, motion blur, dust, steam and wind, plus a hook-first script, captions and synthesised sound. Also puts realistic walking people in the scene, with captured motion and cloth physics. Use when someone asks for a realistic 3D reel, real physics, something falling, breaking or smashing, a "what happens if" safety or awareness video, a realistic explainer without filming, a realistic 3D human or person walking, or wants a flat or low-poly 3D video to look real. No Blender and no rented GPU needed.
 license: MIT
 ---
 
 # Photoreal physics reel
 
-Builds a 9:16 film from scanned assets and a baked physics simulation, rendered frame by frame in headless Chrome through [HyperFrames](https://hyperframes.heygen.com). `template/` is a complete working film (a flower pot falling from a balcony). Copy it, prove it runs, then replace the scene.
+Builds a 9:16 film from scanned assets and a baked physics simulation, rendered frame by frame in headless Chrome through [HyperFrames](https://hyperframes.heygen.com). There are two complete working films. Copy the closer one, prove it runs, then replace the scene:
+
+- `template/`: a flower pot falls from a balcony (rigid bodies, fracture, slow motion)
+- `template-human/`: a man walks down a lane (real body, captured walk, cloth physics)
 
 ## The three ideas that make it look real
 
@@ -16,7 +19,7 @@ Builds a 9:16 film from scanned assets and a baked physics simulation, rendered 
 
 ## Workflow
 
-1. **Pick a story that objects can tell.** Free photoreal people are not available. An empty chair with hot tea says more than a poor 3D human. Read `references/story-and-shots.md`.
+1. **Pick a story, then decide who or what tells it.** Objects still give the strongest close-ups: an empty chair with hot tea says a lot. People work from full body to chest-up, walking or standing. Read `references/story-and-shots.md`, and `references/humans.md` if anyone appears.
 2. **Write the script** with the action already happening in second one. Check every number in it against physics.
 3. **Copy and run the template before changing it:**
    ```bash
@@ -57,6 +60,7 @@ Builds a 9:16 film from scanned assets and a baked physics simulation, rendered 
 | `references/story-and-shots.md` | Choosing a topic, the hook, timing, camera moves |
 | `references/look.md` | Light, exposure, materials, atmosphere, set building |
 | `references/physics.md` | Rapier bake, fracture, slow motion, matching numbers |
+| `references/humans.md` | Any person in the film: choosing, walking, clothes, skin, eyes |
 | `references/voice-and-sound.md` | Voice timing, captions, synthesised effects, the mix |
 | `references/troubleshooting.md` | A frame looks wrong, or something fails |
 

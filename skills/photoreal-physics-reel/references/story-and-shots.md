@@ -1,7 +1,7 @@
 # Story and shots
 
 ## Choose a topic objects can tell
-Good: falling, breaking, spilling, rolling, colliding, being left behind. Poor: anything that depends on faces or hands. Suggest people through what they leave: tea still steaming, spectacles on a newspaper, a walking stick.
+Good: falling, breaking, spilling, rolling, colliding, being left behind. Poor: anything that depends on talking faces or busy hands. A person walking or standing works (`humans.md`). You can also suggest people through what they leave: tea still steaming, spectacles on a newspaper, a walking stick.
 
 ## Shape that works (45 to 50 s)
 | Beat | Time | Job |

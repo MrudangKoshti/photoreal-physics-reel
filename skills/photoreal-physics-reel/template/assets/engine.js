@@ -116,7 +116,7 @@ window.REEL = function (cfg) {
     const A = cfg.assets, sky0 = new Promise((ok, no) => new THREE.RGBELoader().setDataType(THREE.FloatType).load("assets/tex/" + (A.sky || "sky.hdr"), ok, undefined, no));
     const [h, buf] = await Promise.all([sky0, window.SIM ? fetch("assets/sim.bin").then((r) => r.arrayBuffer()) : null, ...A.textures.map(mat), ...A.models.map(gltf)]);
     if (buf) D = new Float32Array(buf); useSky(h); sun.color.setRGB(...(cfg.sunColor || [1, .90, .74])); sun.intensity = cfg.sunLevel || 4.4;
-    S.build(); flush(); ready = true; render(.01); // first draw compiles shaders; the read-back waits for the GPU
+    if (S.preload) await S.preload(); S.build(); flush(); ready = true; render(.01); // first draw compiles shaders; the read-back waits for the GPU
     const gl = renderer.getContext(); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(4)); last = -1;
   }
   return { init, render };

@@ -1,0 +1,16 @@
+{
+  "name": "photoreal-human",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "textures": "python tools/human_textures.py",
+    "bake": "node tools/human.mjs",
+    "sound": "python tools/steps.py",
+    "check": "npx --yes hyperframes@0.10.17 check",
+    "snapshot": "npx --yes hyperframes@0.10.17 snapshot --no-end --timeout 240000",
+    "render": "npx --yes hyperframes@0.10.17 render -q delivery -w 2 --browser-gpu -o renders/raw.mp4"
+  },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

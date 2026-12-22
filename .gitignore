@@ -11,3 +11,10 @@ skills/*/template/assets/audio/
 skills/*/template/assets/sim.*
 skills/*/template/compositions/captions.html
 skills/*/template/compositions/labels.html
+skills/*/template-human/src/
+skills/*/template-human/assets/models/
+skills/*/template-human/assets/tex/
+skills/*/template-human/assets/fonts/
+skills/*/template-human/assets/lib/
+skills/*/template-human/assets/human.*
+skills/*/template-human/assets/*.wav
