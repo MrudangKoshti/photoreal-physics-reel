@@ -1,0 +1,16 @@
+{
+  "name": "photoreal-physics-reel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "bake": "node tools/bake.mjs",
+    "overlays": "python tools/build_overlays.py",
+    "sound": "python tools/sound.py",
+    "check": "npx --yes hyperframes@0.10.17 check",
+    "snapshot": "npx --yes hyperframes@0.10.17 snapshot --no-end --timeout 240000",
+    "render": "npx --yes hyperframes@0.10.17 render -q delivery -w 2 --browser-gpu -o renders/raw.mp4"
+  },
+  "dependencies": { "@dimforge/rapier3d-compat": "0.21.0", "three": "0.170.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

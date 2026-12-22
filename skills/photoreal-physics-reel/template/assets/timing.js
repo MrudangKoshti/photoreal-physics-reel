@@ -1,0 +1,1 @@
+window.AM_T = { below: 2.1, down: 3.65, chair: 7.25, tea: 8.55, dada: 10.12, smashin: 13.0, hit: 13.2, debris: 15.25, speed: 17.55, balls: 19.95, bhit: 21.9, still: 23.95, wind: 25.7, tip: 27.9, hal: 29.8, move: 32.05, safe: 35.65, street: 38.75, card: 42.1, END: 49.2 };

@@ -1,0 +1,13 @@
+node_modules/
+.hyperframes/
+renders/
+snaps*/
+__pycache__/
+skills/*/template/assets/models/
+skills/*/template/assets/tex/
+skills/*/template/assets/fonts/
+skills/*/template/assets/lib/
+skills/*/template/assets/audio/
+skills/*/template/assets/sim.*
+skills/*/template/compositions/captions.html
+skills/*/template/compositions/labels.html

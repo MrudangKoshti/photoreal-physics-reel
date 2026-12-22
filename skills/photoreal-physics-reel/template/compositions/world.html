@@ -1,0 +1,19 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #05070b; overflow: hidden; }
+    #gl { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; }
+  </style>
+  <div id="root" data-composition-id="world" data-width="1080" data-height="1920">
+    <canvas id="gl" width="1080" height="1920"></canvas>
+  </div>
+  <script>
+  (function () {
+    const film = window.FILM(document.getElementById("gl")); let want = 0;
+    window.__hf = window.__hf || {}; window.__hf.buildReady = window.__hf.buildReady || {};
+    window.__hf.buildReady["world"] = film.init().then(() => film.render(want)).catch((e) => { console.error("film init", e && (e.stack || e.message || e.type || e)); throw e; });
+    const tl = gsap.timeline({ paused: true }); tl.to({}, { duration: 0.01 }, window.AM_T.END - 0.01);
+    window.__timelines = window.__timelines || {}; window.__timelines["world"] = tl;
+    window.addEventListener("hf-seek", (e) => { want = e.detail.time; film.render(want); });
+  })();
+  </script>
+</template>
